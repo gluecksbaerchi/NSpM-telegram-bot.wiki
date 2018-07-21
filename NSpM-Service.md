@@ -1,5 +1,5 @@
 The NSpM Service is a simple API for asking questions to DBpedia. Natural language queries are translated into SPARQL queries using the [AKSW/NSpM](https://github.com/AKSW/NSpM) project.
-## Endpunkte
+## Endpoints
 ### POST /nspm
 Transform natural language question to SPARQL query using NSpM and request DBpedia with the result.
 
