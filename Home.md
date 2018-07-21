@@ -2,5 +2,5 @@ Welcome to the NSpM-telegram-bot wiki!
 
 # Components
 * [NSpM Service](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/NSpM-Service)
-* Telegram Bot
+* [Telegram Bot](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/Telegram-Bot)
 * NSpM Project (copied from [NSpM](https://github.com/AKSW/NSpM))
