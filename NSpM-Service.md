@@ -33,6 +33,7 @@ training the network.
 Parameter:	
 * question (required) - question in natural language
 * query (required) - SPARQL query
+
 Response:
 * status 400 if question or query not given
 * status 200 else
