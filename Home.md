@@ -6,5 +6,5 @@ We would like to draw your attention to our project, the DBPedia Query Bot. Duri
 * [Bot](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/HowTo-Bot)
 # Components
 * [NSpM Service](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/NSpM-Service)
-* [Telegram Bot](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/Telegram-Bot)
+* [Telegram Service](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/Telegram-Bot)
 * NSpM Project (copied from [NSpM](https://github.com/AKSW/NSpM))
