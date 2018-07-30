@@ -2,6 +2,8 @@ We would like to draw your attention to our project, the DBPedia Query Bot. Duri
 
 # How to get started
 * [Install Instructions](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/Install-Instructions)
+# How to use the bot
+* [Bot](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/HowTo-Bot)
 # Components
 * [NSpM Service](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/NSpM-Service)
 * [Telegram Bot](https://github.com/gluecksbaerchi/NSpM-telegram-bot/wiki/Telegram-Bot)
