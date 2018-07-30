@@ -1,1 +1,14 @@
+The Telegram Service contains the backend for your Telegram Bot. It uses NodeJS and Telegraf (NodeJS Telegram Bot API). When a user types a message to your bot, the Telegram Service will know and decide how to handle the message.
 
+## Structure
+* bot.js
+* http_service.js
+* message_service.js
+
+## bot.js
+The bot.js uses Telegraf to build the Bot and to install event-handling. Every command that is so supported and every message that will get an answer can be found there.
+´´´´
+bot.command('start', (ctx) => {
+    ctx.reply(messages.start_msg);
+});
+´´´´
